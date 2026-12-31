@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F3A34">
+  <title>A Christmas for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Gaegu:wght@400;700&family=Libre+Caslon+Text:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <button id="mute" class="mute" type="button" aria-label="Mute music" aria-pressed="false">
+    <span class="mute-icon" aria-hidden="true">♪</span>
+  </button>
+
+  <main>
+    <section class="scene envelope-scene" id="envelope">
+      <div class="moon" aria-hidden="true"></div>
+      <div class="stars" aria-hidden="true"></div>
+      <article class="letter-envelope" aria-label="A sealed Christmas letter">
+        <div class="envelope-flap"></div>
+        <div class="letter-paper">
+          <div class="letter-face letter-front">
+            <p>For</p>
+            <h1>Gianna</h1>
+            <small>open this little letter</small>
+          </div>
+          <div class="letter-face letter-message" aria-hidden="true">
+            <p class="eyebrow">A little note for you</p>
+            <h2>Gianna,</h2>
+            <p>Merry Christmas!!! May all the love and peace find you sweetie</p>
+            <span>with all my love</span>
+          </div>
+        </div>
+        <button type="button" class="wax-seal" aria-label="Open the Christmas letter" aria-pressed="false">
+          <span>G</span>
+        </button>
+        <p class="open-instruction">tap the seal</p>
+      </article>
+    </section>
+
+    <section class="scene greeting" id="greeting">
+      <div class="scene-heading">
+        <p class="eyebrow">December 24</p>
+        <h2>Merry Christmas,<br><em>Gianna</em></h2>
+      </div>
+      <div class="village" aria-label="Snowy illustrated village">
+        <div class="hill hill-back"></div>
+        <div class="hill hill-front"></div>
+        <div class="house house-one"><i></i><b></b></div>
+        <div class="house house-two"><i></i><b></b></div>
+        <div class="house house-three"><i></i><b></b></div>
+        <div class="pine pine-one"></div>
+        <div class="pine pine-two"></div>
+        <div class="pine pine-three"></div>
+      </div>
+      <button class="snowman" type="button" aria-label="Make the snowman wave">
+        <span class="snowman-wave" aria-hidden="true"></span>
+        <span class="snowman-head"><i></i></span>
+        <span class="snowman-body"></span>
+        <span class="snowman-nameplate">Me</span>
+      </button>
+      <p class="snowball-help">drag to roll a snowball, then release to toss it at Me (dont throw too hard)</p>
+      <p class="doodle-dash" aria-hidden="true">this little world is warmer with you</p>
+    </section>
+
+    <section class="scene story" id="story">
+      <header class="paper-heading">
+        <p class="eyebrow">Chapter one</p>
+        <h2>Our little story</h2>
+      </header>
+      <div class="fairy-light">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="photo-string">
+        <article class="polaroid photo-a">
+          <div class="photo-art sunset"><img src="https://burst.shopifycdn.com/photos/a-couple-holding-hands-stands-in-the-snow.jpg?width=640&format=pjpg&exif=0&iptc=0" alt="A couple holding hands under snowy trees" loading="lazy" onerror="this.remove()"></div>
+          <p>December 2024</p>
+          <small>When me met super cow</small>
+        </article>
+        <article class="polaroid photo-b">
+          <div class="photo-art lake"><img src="https://burst.shopifycdn.com/photos/a-couple-hold-hands-while-walking-through-the-snow.jpg?width=640&format=pjpg&exif=0&iptc=0" alt="A couple walking through the snow" loading="lazy" onerror="this.remove()"></div>
+          <p>All other days</p>
+          <small>Fight fight guess shes a boxing champ</small>
+        </article>
+        <article class="polaroid photo-c">
+          <div class="photo-art cafe"><img src="https://burst.shopifycdn.com/photos/holding-hands-in-the-cold.jpg?width=640&format=pjpg&exif=0&iptc=0" alt="Two people holding hands in the cold" loading="lazy" onerror="this.remove()"></div>
+          <p>December 2026</p>
+          <small>Damn two years went by just like that</small>
+        </article>
+      </div>
+      <aside class="days-card">
+        <strong id="daysCount"></strong>
+        <span>days of choosing<br>each other</span>
+      </aside>
+      <p class="photo-credit">Hehe random pics of some couple on the internets</p>
+    </section>
+
+    <section class="scene reasons" id="reasons">
+      <header class="paper-heading">
+        <p class="eyebrow">A few from the top of my list</p>
+        <h2>Reasons I love you</h2>
+      </header>
+      <div class="tree-wrap">
+        <canvas id="tree" role="img" aria-label="A paper Christmas tree you can turn"></canvas>
+        <button class="ornament ornament-1" type="button" aria-label="Reason 1" data-reason="You make up my best memories.">1</button>
+        <button class="ornament ornament-2" type="button" aria-label="Reason 2" data-reason="You remember the little things.">2</button>
+        <button class="ornament ornament-3" type="button" aria-label="Reason 3" data-reason="My Christmas huggies to youuu.">3</button>
+        <button class="ornament ornament-4" type="button" aria-label="Reason 4" data-reason="Can you imagine two years of fighting lmao.">4</button>
+        <button class="ornament ornament-5" type="button" aria-label="Reason 5" data-reason="And you are still here yayyy!!!.">5</button>
+      </div>
+      <p class="reason-card" aria-live="polite">Tap a bauble</p>
+      <p class="reason-note">drag to turn the tree, brush off the snow</p>
+    </section>
+
+    <section class="scene gifts" id="gifts">
+      <header class="paper-heading">
+        <p class="eyebrow">Gift packages, big fatty</p>
+        <h2>For you</h2>
+      </header>
+      <div class="gift-grid">
+        <article class="gift" tabindex="0">
+          <div class="gift-box">
+            <div class="gift-lid"><i></i></div>
+            <div class="gift-body"><i></i></div>
+          </div>
+          <div class="gift-message">Buffalo gets to<br><strong>spend time with meeee</strong></div>
+          <p>Coupon</p>
+        </article>
+        <article class="gift" tabindex="0">
+          <div class="gift-box blue">
+            <div class="gift-lid"><i></i></div>
+            <div class="gift-body"><i></i></div>
+          </div>
+          <div class="gift-message">Remember when<br><strong>we used to stay awake watching movies and talkn trash?</strong></div>
+          <p>A memory</p>
+        </article>
+        <article class="gift" tabindex="0">
+          <div class="gift-box gold">
+            <div class="gift-lid"><i></i></div>
+            <div class="gift-body"><i></i></div>
+          </div>
+          <div class="gift-message">“Me will be<br><strong>here to annoy your head for a very long time .”</strong></div>
+          <p>A promise</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="scene finale" id="finale">
+      <div class="mistletoe" aria-label="Peel back the mistletoe">
+        <span class="leaf leaf-a"></span><span class="leaf leaf-b"></span>
+        <span class="berry berry-a"></span><span class="berry berry-b"></span>
+        <button type="button">A secret note</button>
+      </div>
+      <div class="final-heart" aria-hidden="true">
+        <div class="heart-layer"></div>
+      </div>
+      <div class="final-copy">
+        <p class="eyebrow">One last thing</p>
+        <h2>You are my<br><em>favourite place to be.</em></h2>
+        <p class="final-question">So… will you spend another Christmas with me?</p>
+        <button class="yes-button" type="button">Always <span>♡</span></button>
+      </div>
+      <div class="penguins" aria-label="Two penguins">
+        <span class="penguin penguin-one"></span>
+        <span class="penguin penguin-two"></span>
+      </div>
+      <div class="sleepy-cat" aria-label="A sleepy cat in a Santa hat">
+        <span class="cat-hat"></span><span class="cat-head"></span><span class="cat-body"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
